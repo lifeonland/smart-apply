@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "question_pattern": "Are you legally authorized to work in the country where this role is based, or able to work as an international B2B contractor?",
+      "normalized_question": "legally authorized work country international b2b contractor",
+      "answer": "Yes. I am authorized to work in India and am fully set up for international B2B contractor / Employer of Record (Deel, Remote.com, Oyster) engagements.",
+      "category": "work_authorization",
+      "usage_count": 4,
+      "last_used_at": "2026-12-10T11:30:00Z",
+      "auto_learned": false
+    },
+    {
+      "question_pattern": "Will you now or in the future require visa sponsorship for employment?",
+      "normalized_question": "now future require visa sponsorship employment",
+      "answer": "No sponsorship required for remote B2B/EOR or India-based roles.",
+      "category": "sponsorship",
+      "usage_count": 7,
+      "last_used_at": "2026-12-10T11:45:00Z",
+      "auto_learned": false
+    },
+    {
+      "question_pattern": "What is your notice period or earliest available start date?",
+      "normalized_question": "notice period earliest available start date",
+      "answer": "30 days (negotiable to 2 weeks for the right opportunity).",
+      "category": "availability",
+      "usage_count": 5,
+      "last_used_at": "2026-12-10T10:15:00Z",
+      "auto_learned": false
+    },
+    {
+      "question_pattern": "What are your annual base salary or compensation expectations?",
+      "normalized_question": "annual base salary compensation expectations",
+      "answer": "Open to market-aligned compensation around $95,000-$115,000 USD (or local equivalent) depending on total package and remote flexibility.",
+      "category": "compensation",
+      "usage_count": 3,
+      "last_used_at": "2026-12-10T09:00:00Z",
+      "auto_learned": false
+    }
+  ]
+}

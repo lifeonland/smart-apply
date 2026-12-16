@@ -1,0 +1,131 @@
+{
+  "full_name": "Aarav Sharma",
+  "email": "aarav.sharma@example.com",
+  "phone": "+91-98765-43210",
+  "location": "Bengaluru, India",
+  "linkedin_url": "https://www.linkedin.com/in/aarav-sharma-example",
+  "portfolio_url": "https://aaravsharma.example.dev",
+  "headline": "Senior Product & Platform Operations Lead | Distributed Systems & FinTech Growth",
+  "summary": "Platform operations and product engineering leader with 7+ years scaling B2B FinTech workflows across APAC and global remote teams, reducing settlement latency by 42% and growing enterprise NRR to 118%.",
+  "core_skills": [
+    "Distributed Systems",
+    "Python",
+    "SQL",
+    "API Architecture",
+    "Cross-Functional Leadership",
+    "Payments & Ledger Operations",
+    "Incident Management",
+    "Product Strategy",
+    "Terraform",
+    "PostgreSQL"
+  ],
+  "domain_tags": [
+    "FinTech",
+    "B2B SaaS",
+    "Platform Engineering",
+    "Operations"
+  ],
+  "experiences": [
+    {
+      "company": "FinScale Payments",
+      "title": "Staff Platform Operations Engineer",
+      "start_date": "2022-04",
+      "end_date": "Present",
+      "location": "Bengaluru, India (Hybrid)",
+      "bullets": [
+        "Redesigned high-throughput reconciliation pipelines in Python and PostgreSQL, cutting settlement latency by 42% across 1.8M daily transactions.",
+        "Partnered with Enterprise Sales and Compliance to onboard 28 global B2B customers, contributing to 118% net revenue retention.",
+        "Built automated SLA alerting and runbooks that reduced P1 mean-time-to-resolution from 48 minutes to 11 minutes."
+      ],
+      "metrics": [
+        "42%",
+        "1.8M",
+        "28",
+        "118%",
+        "48 minutes",
+        "11 minutes"
+      ]
+    },
+    {
+      "company": "CloudBridge Tech",
+      "title": "Senior Backend & Operations Engineer",
+      "start_date": "2019-06",
+      "end_date": "2022-03",
+      "location": "Remote",
+      "bullets": [
+        "Led migration of 14 legacy monolith services to containerized APIs, lowering cloud compute spend by $240K annually.",
+        "Mentored 6 engineers across 3 time zones while maintaining 99.95% API uptime."
+      ],
+      "metrics": [
+        "14",
+        "$240K",
+        "6",
+        "3",
+        "99.95%"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "National Institute of Technology Karnataka",
+      "degree": "B.Tech",
+      "field_of_study": "Computer Science and Engineering",
+      "graduation_date": "2019-05",
+      "honors": "First Class with Distinction"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect - Associate"
+  ],
+  "verified_metrics": [
+    "7+",
+    "42%",
+    "118%",
+    "1.8M",
+    "28",
+    "48 minutes",
+    "11 minutes",
+    "14",
+    "$240K",
+    "6",
+    "3",
+    "99.95%"
+  ],
+  "preferences": {
+    "target_roles": [
+      "Staff Platform Engineer",
+      "Technical Operations Lead",
+      "Solutions Architect",
+      "Senior Backend Engineer"
+    ],
+    "target_locations": [
+      "Remote",
+      "Bengaluru, India",
+      "Global Remote"
+    ],
+    "remote_only": false,
+    "excluded_keywords": [
+      "24/7 rotational shift",
+      "mandatory weekend on-call",
+      "unpaid trial",
+      "US security clearance"
+    ],
+    "excluded_companies": [],
+    "work_authorizations": [
+      "India Citizen",
+      "B2B Contractor (Deel / Remote.com / EOR)"
+    ],
+    "visa_sponsorship_required": false,
+    "notice_period_days": 30,
+    "compensation": {
+      "currency": "USD",
+      "min_annual": 75000,
+      "target_annual": 110000,
+      "hourly_contractor_min": 55,
+      "accepts_b2b_eor": true
+    }
+  },
+  "raw_resume_text": "",
+  "source_filename": "example_resume.pdf",
+  "updated_at": "2026-12-10T12:00:00Z"
+}

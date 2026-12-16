@@ -1,0 +1,57 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "smartapply"
+version = "0.1.0"
+description = "Universal, callback-focused job discovery, truth-grounded ATS resume tailoring, autonomous form-filling, and recruiter outreach agent."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11,<3.14"
+authors = [
+    { name = "Smart Apply Contributors" }
+]
+keywords = ["ats", "resume", "job-search", "browser-use", "gemini", "career-agent", "streamlit"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+dependencies = [
+    "browser-use>=1.0.0",
+    "google-genai>=1.10.0",
+    "python-jobspy>=1.1.78",
+    "pydantic>=2.10.0",
+    "weasyprint>=63.0",
+    "python-docx>=1.1.2",
+    "pypdf>=5.1.0",
+    "markdown>=3.7",
+    "pandas>=2.2.3",
+    "httpx>=0.28.1",
+    "streamlit>=1.41.0",
+    "python-dotenv>=1.0.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.4",
+    "pytest-asyncio>=0.25.0",
+]
+
+[project.scripts]
+smartapply = "cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["core"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
