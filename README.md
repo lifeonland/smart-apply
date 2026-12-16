@@ -4,7 +4,7 @@
 
 # Smart Apply
 
-**Stop spray-and-pray. Maximize callbacks with truth-grounded ATS resume tailoring, Co-Pilot Chrome auto-fill, and direct recruiter outreach — 100% locally on your machine.**
+**Stop spray-and-pray. Maximize callbacks with truth-grounded ATS resume tailoring, Co-Pilot Chrome auto-fill, and direct recruiter outreach — in a local-first workflow you control.**
 
 [![Python 3.11 - 3.13](https://img.shields.io/badge/Python-3.11%20%7C%203.12%20%7C%203.13-18181B?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
 [![Managed with uv](https://img.shields.io/badge/Package%20Manager-uv-059669?style=flat-square)](https://docs.astral.sh/uv/)
@@ -12,7 +12,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-059669?style=flat-square)](LICENSE)
 [![CI Workflow](https://img.shields.io/badge/CI-pytest%20verified-059669?style=flat-square)](.github/workflows/ci.yml)
 
-Works for **any profession** (Tech, Finance, Healthcare, Operations, Design, Executive) and **any region**, with **zero monthly subscription** — powered by your own free Google Gemini key and local Chrome.
+Works for **any profession** (Tech, Finance, Healthcare, Operations, Design, Executive) and **any region**, with **zero monthly subscription** — powered by your own Google Gemini key and local Chrome. Candidate profiles and generated files are stored locally; AI features and job discovery communicate with external services.
 
 ---
 
@@ -22,12 +22,12 @@ Most AI apply tools either blast the same PDF blindly or let an LLM invent fake 
 
 | Capability | Typical Auto-Apply Bots | Smart Apply |
 | :--- | :--- | :--- |
-| **Resume Integrity** | Generic AI rewrites or invented metrics | **Verified Fact Ledger + Hallucination Guard** locks employers, dates, titles & numbers |
+| **Resume Integrity** | Generic AI rewrites or invented metrics | **Verified Fact Ledger + Hallucination Guard** checks employers, dates, titles & numbers |
 | **Change Visibility** | Black-box PDF output | Side-by-side **Original vs. Tailored** diff + PDF, DOCX, Markdown, TXT, HTML exports |
 | **Submission Safety** | Blind auto-submit / frequent bot blocks | **Co-Pilot Mode** fills in dedicated Chrome & pauses before Submit |
 | **Job Quality** | Single board, stale/ghost listings | Scans LinkedIn, Indeed, Glassdoor, Naukri, remote feeds & direct ATS + filters closed roles |
-| **After Applying** | Stops at "Submit" | **Recruiter Bypass** (< 280-char notes + cold email) & **A/B Callback Analytics** |
-| **Privacy & Cost** | \$30–\$99/mo SaaS hosting your PII | **100% local**, open-source MIT, free Gemini API tier |
+| **After Applying** | Stops at "Submit" | **Recruiter Bypass** (notes capped at 280 characters + cold email) & **A/B Callback Analytics** |
+| **Privacy & Cost** | SaaS hosting candidate data | **Local-first storage**, open-source MIT, and your own Gemini API key; AI and job-site requests still leave your device |
 
 ---
 
@@ -62,10 +62,10 @@ Most AI apply tools either blast the same PDF blindly or let an LLM invent fake 
 
 ![Smart Apply Architecture Workflow](assets/workflow_diagram.png)
 
-1. **Home** — Upload one `.pdf` or `.docx` resume, add your free Gemini API key once, manage reusable screening Q&A memory, or enable an optional per-user `crontab` / macOS LaunchAgent schedule.
-2. **Search & Apply** — Scan fresh roles globally, filter **Ready / Applied / Skipped**, inspect exact **Original vs. Tailored** diffs + tailored **Cover Letters** in **Resume Studio**, download in 5 formats, and auto-fill forms in Chrome.
-3. **Recruiter Bypass** — Review short (< 280 chars) metric-backed LinkedIn notes and follow-up emails, and send via LinkedIn, Gmail, Mail app, or SMTP.
-4. **Callback Analytics** — Track `Discovered -> Fit Passed -> Applied -> Outreach Sent -> Replied -> Interview` and compare which resume angle wins callbacks.
+1. **Home** — Upload one `.pdf` or `.docx` resume, add your Gemini API key, manage screening Q&A memory, or configure an optional per-user schedule.
+2. **Search & Apply** — Scan roles, review fit scores, inspect original vs. tailored resumes and cover letters, export files, and fill application forms in Chrome.
+3. **Recruiter Bypass** — Review and edit concise LinkedIn notes and follow-up emails, then choose LinkedIn, Gmail, Mail, or optional SMTP sending.
+4. **Callback Analytics** — Track the application funnel and compare outcomes by resume positioning angle.
 
 ---
 
@@ -80,7 +80,7 @@ uv sync
 ### 2. Optional: configure `.env` (or enter in the UI)
 ```bash
 cp .env.example .env
-# Add your free key from https://aistudio.google.com/apikey
+# Add your key from https://aistudio.google.com/apikey
 ```
 
 ### 3. Launch Smart Apply
@@ -92,9 +92,13 @@ uv run streamlit run app.py --server.port 8502
 
 ---
 
+## Documentation
+
+Start with the [documentation guide](docs/README.md) for setup, the end-to-end workflow, configuration, privacy, and CLI/scheduling details.
+
 ## Privacy, Tests & Contributing
 
-- Your `.env`, uploaded resumes (`profiles/`), Chrome session, and logs (`output/`) stay strictly on your machine and are excluded in [.gitignore](.gitignore).
+- Your `.env`, candidate profile (`profiles/`), Chrome session, and logs/generated resumes (`output/`) are stored locally and excluded in [.gitignore](.gitignore). **This does not mean all processing is offline:** resume/profile details are sent to Google Gemini for AI features, while discovery and application steps contact job sites and other services. See the [privacy guide](docs/privacy.md).
 - Run compilation and unit tests anytime:
   ```bash
   uv run python -m py_compile app.py cli.py core/*.py
