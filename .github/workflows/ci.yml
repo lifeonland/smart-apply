@@ -27,7 +27,13 @@ jobs:
         run: uv sync
 
       - name: Verify Python compilation
+        id: compile
         run: uv run python -m py_compile app.py cli.py core/*.py
 
       - name: Run unit tests
-        run: uv run pytest -v
+        id: pytest
+        run: uv run pytest -v --junitxml="${{ runner.temp }}/pytest-report.xml"
+
+      - name: Publish test summary
+        if: always()
+        run: uv run python .github/scripts/write_ci_summary.py "${{ runner.temp }}/pytest-report.xml" "${{ steps.compile.outcome }}"
